@@ -1,3 +1,3 @@
-# script_new.js — contribution module (updated 2026-11-28 10:00:53)
-# build: 20261128-HBD
-export const BUILD = '20261128';
+# script_new.js — contribution module (updated 2026-11-29 10:00:40)
+# build: 20261129-HBD
+export const BUILD = '20261129';
